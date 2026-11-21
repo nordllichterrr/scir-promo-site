@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCIR Design System</title>
+  <link rel="stylesheet" href="components.css">
+</head>
+<body>
+  <main class="ds-container">
+    <header>
+      <span class="ds-badge">SCIR LAB · UI KIT</span>
+      <h1>Design System</h1>
+      <p class="ds-muted">Библиотека компонентов интерфейса SCIR Lab</p>
+      <input class="ds-input" id="componentSearch"
+             placeholder="Поиск компонентов..." aria-label="Поиск компонентов">
+    </header>
+
+    <section class="ds-section">
+      <h2>Atoms</h2>
+      <div class="ds-grid">
+        <article class="ds-card" data-component="button">
+          <h3>Button</h3>
+          <button class="ds-button">Primary</button>
+          <button class="ds-button secondary">Secondary</button>
+        </article>
+        <article class="ds-card" data-component="input">
+          <h3>Input</h3>
+          <input class="ds-input" placeholder="Введите значение">
+        </article>
+        <article class="ds-card" data-component="label">
+          <h3>Label</h3>
+          <label for="demoInput">Email address</label>
+          <input id="demoInput" class="ds-input" placeholder="name@example.com">
+        </article>
+        <article class="ds-card" data-component="badge">
+          <h3>Badge</h3>
+          <span class="ds-badge">Active</span>
+          <span class="ds-badge" style="color:var(--color-secondary)">Draft</span>
+        </article>
+        <article class="ds-card" data-component="avatar">
+          <h3>Avatar</h3>
+          <div class="ds-avatar">S</div>
+        </article>
+        <article class="ds-card" data-component="spinner">
+          <h3>Spinner</h3>
+          <div class="ds-spinner" aria-label="Загрузка"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ds-section">
+      <h2>Molecules</h2>
+      <div class="ds-grid">
+        <article class="ds-card" data-component="form field">
+          <h3>Form Field</h3>
+          <div class="ds-form-field">
+            <label for="formEmail">Email</label>
+            <input id="formEmail" class="ds-input" placeholder="Email">
+          </div>
+        </article>
+        <article class="ds-card" data-component="search field">
+          <h3>Search Field</h3>
+          <div class="ds-search">
+            <input class="ds-input" placeholder="Search experiments">
+            <button class="ds-button">Search</button>
+          </div>
+        </article>
+        <article class="ds-card" data-component="metric card">
+          <h3>Metric Card</h3>
+          <p class="ds-muted">NDCG@10</p>
+          <div class="ds-metric">0.842</div>
+          <span class="ds-badge">+4.2%</span>
+        </article>
+        <article class="ds-card" data-component="status indicator">
+          <h3>Status Indicator</h3>
+          <div class="ds-status">
+            <span class="ds-dot"></span>
+            <span>Experiment completed</span>
+          </div>
+        </article>
+        <article class="ds-card" data-component="navigation item">
+          <h3>Navigation Item</h3>
+          <div class="ds-nav-item">Experiments</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ds-section">
+      <h2>Organisms</h2>
+      <div class="ds-grid">
+        <article class="ds-card" data-component="navbar">
+          <h3>Navbar</h3>
+          <nav class="ds-nav-item">SCIR Lab &nbsp; Dashboard &nbsp; Experiments</nav>
+        </article>
+        <article class="ds-card" data-component="auth form">
+          <h3>Auth Form</h3>
+          <div class="ds-form-field">
+            <input class="ds-input" placeholder="Email">
+            <input class="ds-input" type="password" placeholder="Password">
+            <button class="ds-button">Sign in</button>
+          </div>
+        </article>
+        <article class="ds-card" data-component="results table">
+          <h3>Results Table</h3>
+          <table class="ds-table">
+            <thead><tr><th>Metric</th><th>Value</th></tr></thead>
+            <tbody>
+              <tr><td>HR@10</td><td>0.76</td></tr>
+              <tr><td>NDCG@10</td><td>0.84</td></tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="ds-card ds-experiment" data-component="experiment card">
+          <h3>Experiment Card</h3>
+          <p>Serendipity-2018</p>
+          <p class="ds-muted">Top-K: 10 · Users: 100</p>
+          <span class="ds-badge">Completed</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="ds-section">
+      <h2>Interactive states</h2>
+      <div class="ds-card">
+        <p class="ds-muted">Переключение состояния кнопки:</p>
+        <button class="ds-button" id="stateButton">Active</button>
+        <p class="ds-muted" id="stateDescription">Кнопка активна.</p>
+      </div>
+    </section>
+  </main>
+  <script src="components.js"></script>
+</body>
+</html>
