@@ -34,3 +34,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## License
+
+SCIR Promo Site is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 [Copyright Holder]
+
+You are free to use, modify, distribute, and adapt this software, including for academic, research, educational, and commercial purposes, subject to the terms of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
