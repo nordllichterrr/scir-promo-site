@@ -39,7 +39,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 SCIR Promo Site is licensed under the [MIT License](LICENSE).
 
-Copyright (c) 2026 [Copyright Holder]
+Copyright (c) 2026 Ekaterina Lemdiasova
 
 You are free to use, modify, distribute, and adapt this software, including for academic, research, educational, and commercial purposes, subject to the terms of the MIT License.
 
